@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# Generated HTML files (optional - can be regenerated)
+# Note: Sankey visualizations in Visual Exports are kept
+*.html
+!Visual\ Exports/*.html
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment
+venv/
+env/
+ENV/
+.env
